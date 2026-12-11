@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10251f">
+  <meta name="description" content="SEN DIGITAL AI aide les commerces et les services du Sénégal à accueillir leurs clients et à se faire connaître.">
+  <link rel="icon" href="/assets/sen-icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <title>SEN DIGITAL AI — Le digital au service du commerce local</title>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="topbar">
+    <a class="brand" href="#accueil" aria-label="SEN DIGITAL AI, accueil">
+      <span class="brand-mark" aria-hidden="true">S<span>.</span></span>
+      <span class="brand-name">SEN DIGITAL <b>AI</b></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="#services">Découvrir</a>
+      <a href="#comment">Comment ça marche</a>
+    </nav>
+    <button class="button button-dark top-action" data-open-chat>Parler à SENIA <span aria-hidden="true">↗</span></button>
+  </header>
+
+  <main id="contenu">
+    <section class="hero section-wrap" id="accueil">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse-dot"></span> L'intelligence locale, tout simplement</p>
+        <h1>Le commerce local<br>à portée de <span>conversation.</span></h1>
+        <p class="hero-description">Trouvez un service, découvrez un commerce ou posez votre question. SENIA, votre assistante, vous guide en quelques mots.</p>
+        <div class="hero-actions">
+          <button class="button button-lime" data-open-chat>Discuter avec SENIA <span aria-hidden="true">→</span></button>
+          <a class="text-link" href="#services">Explorer les services <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-proof"><div class="avatar-stack" aria-hidden="true"><i>F</i><i>A</i><i>M</i></div><span>Les talents et commerces du Sénégal, réunis au même endroit.</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Aperçu de la conversation avec SENIA">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="spark spark-one">✳</div><div class="spark spark-two">✦</div>
+        <div class="demo-card">
+          <div class="demo-head"><div class="senia-avatar">S</div><div><strong>SENIA</strong><small>Votre assistante locale <span class="online-dot"></span></small></div><span class="more-dots">···</span></div>
+          <div class="demo-chat">
+            <div class="chat-date">AUJOURD'HUI, 10:42</div>
+            <div class="bubble bubble-user">Je cherche un bon tailleur à Dakar 👋</div>
+            <div class="bubble bubble-assistant"><span class="mini-spark">✦</span> Bien sûr ! Je peux vous aider à trouver un atelier de couture près de chez vous. Dans quel quartier êtes-vous ?</div>
+            <div class="typing"><i></i><i></i><i></i></div>
+          </div>
+          <div class="demo-input"><span>Écrivez votre message...</span><b>↑</b></div>
+        </div>
+        <div class="floating-tag"><span class="tag-icon">✦</span><span><b>Réponse instantanée</b><small>Disponible à tout moment</small></span></div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Les avantages de SEN DIGITAL AI">
+      <div class="trust-inner"><span>UNE PLATEFORME PENSÉE POUR VOUS</span><div><b>✳</b> Simple à utiliser</div><div><b>✳</b> Proche de chez vous</div><div><b>✳</b> Disponible 24h/24</div></div>
+    </section>
+
+    <section class="services section-wrap" id="services">
+      <div class="section-heading">
+        <div><p class="eyebrow">LE SAVOIR-FAIRE D'ICI</p><h2>Un besoin ? <span>On connaît quelqu'un.</span></h2></div>
+        <p>Des professionnels et commerces locaux, prêts à vous rendre service.</p>
+      </div>
+      <div class="directory-tools">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="service-search" type="search" placeholder="Ex. : coiffure, dépannage, repas..." aria-label="Rechercher un commerce ou un service"><kbd>/</kbd></label>
+        <div class="category-list" role="group" aria-label="Filtrer par catégorie">
+          <button class="category-chip is-active" data-category="Tous">Tout voir</button>
+          <button class="category-chip" data-category="Maison">Maison</button>
+          <button class="category-chip" data-category="Beauté">Beauté</button>
+          <button class="category-chip" data-category="Restauration">Restauration</button>
+          <button class="category-chip" data-category="Services">Services</button>
+        </div>
+      </div>
+      <div class="service-grid" id="service-grid">
+        <article class="service-card" data-category="Maison" data-search="keur jamm plomberie dépannage maison dakar artisan">
+          <div class="card-cover cover-home"><span class="cover-symbol">⌂</span><span class="card-badge">Disponible aujourd'hui</span></div>
+          <div class="card-content"><div class="card-meta"><span>MAISON & TRAVAUX</span><span class="rating">★ 4,9</span></div><h3>Keur Jamm Dépannage</h3><p>Plomberie, électricité et petits travaux à Dakar.</p><div class="card-bottom"><span class="location">⌖ Dakar, Sénégal</span><button class="contact-link" data-business="Keur Jamm Dépannage">Contacter <span>↗</span></button></div></div>
+        </article>
+        <article class="service-card" data-category="Beauté" data-search="studio awa beauté coiffure tresses maquillage dakar">
+          <div class="card-cover cover-beauty"><span class="cover-symbol">✳</span><span class="card-badge">Sur rendez-vous</span></div>
+          <div class="card-content"><div class="card-meta"><span>BEAUTÉ & BIEN-ÊTRE</span><span class="rating">★ 4,8</span></div><h3>Studio Awa</h3><p>Coiffure, tresses et soins avec une touche naturelle.</p><div class="card-bottom"><span class="location">⌖ Médina, Dakar</span><button class="contact-link" data-business="Studio Awa">Contacter <span>↗</span></button></div></div>
+        </article>
+        <article class="service-card" data-category="Restauration" data-search="teranga cuisine repas restaurant livraison yassa dakar">
+          <div class="card-cover cover-food"><span class="cover-symbol">✳</span><span class="card-badge">Commande ouverte</span></div>
+          <div class="card-content"><div class="card-meta"><span>RESTAURATION</span><span class="rating">★ 5,0</span></div><h3>La Table de Teranga</h3><p>Des plats faits maison, généreux et pleins de soleil.</p><div class="card-bottom"><span class="location">⌖ Plateau, Dakar</span><button class="contact-link" data-business="La Table de Teranga">Contacter <span>↗</span></button></div></div>
+        </article>
+        <article class="service-card" data-category="Services" data-search="ndank ndank livraison coursier colis transport dakar">
+          <div class="card-cover cover-delivery"><span class="cover-symbol">➜</span><span class="card-badge">Réponse rapide</span></div>
+          <div class="card-content"><div class="card-meta"><span>LIVRAISON & COURSES</span><span class="rating">★ 4,9</span></div><h3>Ndank Ndank Courses</h3><p>Vos colis et achats livrés dans Dakar en toute simplicité.</p><div class="card-bottom"><span class="location">⌖ Dakar & environs</span><button class="contact-link" data-business="Ndank Ndank Courses">Contacter <span>↗</span></button></div></div>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>Aucun résultat pour cette recherche. Demandez à SENIA de vous aider à trouver.</p>
+      <div class="directory-cta"><span>Vous êtes commerçant ou prestataire ?</span><button class="button button-outline" data-open-chat>Rejoindre la plateforme <span>→</span></button></div>
+    </section>
+
+    <section class="how section-wrap" id="comment">
+      <div class="how-intro"><p class="eyebrow">SANS COMPLICATION</p><h2>Un bon service,<br><span>en trois messages.</span></h2><p>Pas besoin de télécharger quoi que ce soit. Dites ce qu'il vous faut, SENIA s'occupe du reste.</p><button class="button button-lime" data-open-chat>Essayer maintenant <span>→</span></button></div>
+      <div class="steps"><article><span class="step-number">01</span><div><h3>Expliquez votre besoin</h3><p>Une question, une recherche ou une demande : écrivez comme vous le diriez à un proche.</p></div><span class="step-icon">✎</span></article><article><span class="step-number">02</span><div><h3>Laissez SENIA vous guider</h3><p>Votre assistante vous oriente vers les bonnes informations et les prestataires adaptés.</p></div><span class="step-icon">✳</span></article><article><span class="step-number">03</span><div><h3>Passez à l'action</h3><p>Choisissez votre professionnel et contactez-le directement pour finaliser votre demande.</p></div><span class="step-icon">↗</span></article></div>
+    </section>
+
+    <section class="closing-cta"><div><p class="eyebrow">LE LOCAL A DE L'AVENIR</p><h2>On commence<br>par quoi ?</h2></div><button class="button button-dark" data-open-chat>Discuter avec SENIA <span>↗</span></button><span class="closing-deco" aria-hidden="true">✳</span></section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#accueil"><span class="brand-mark">S<span>.</span></span><span class="brand-name">SEN DIGITAL <b>AI</b></span></a><p>Le digital au service du commerce local.</p><span>© <span id="year"></span> SEN DIGITAL AI · Fait avec soin au Sénégal</span></footer>
+
+  <button class="chat-fab" id="chat-fab" data-open-chat aria-label="Ouvrir la conversation avec SENIA"><span>✦</span><i></i></button>
+  <section class="chat-panel" id="chat-panel" aria-label="Conversation avec SENIA" aria-hidden="true">
+    <header class="chat-panel-head"><div class="senia-avatar">S</div><div><strong>SENIA</strong><small><span class="online-dot"></span> En ligne · Démo</small></div><button class="close-chat" id="close-chat" aria-label="Fermer la conversation">×</button></header>
+    <div class="chat-messages" id="chat-messages" aria-live="polite"><div class="message message-bot">Bonjour ! 👋 Je suis <strong>SENIA</strong>, votre assistante locale. Que recherchez-vous aujourd'hui ?</div><div class="quick-prompts"><button data-prompt="Je cherche un service près de chez moi">Trouver un service</button><button data-prompt="Je suis commerçant et je veux rejoindre">Je suis commerçant</button></div></div>
+    <form class="chat-form" id="chat-form"><label class="sr-only" for="chat-input">Votre message</label><input id="chat-input" type="text" placeholder="Écrivez votre message..." autocomplete="off" required><button aria-label="Envoyer le message">↑</button></form><p class="demo-note">Assistant en démonstration · Les réponses sont générées localement.</p>
+  </section>
+  <script src="/app.js" defer></script>
+</body>
+</html>

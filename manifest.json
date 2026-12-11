@@ -1,0 +1,14 @@
+{
+  "name": "SEN DIGITAL AI — Commerce local",
+  "short_name": "SEN DIGITAL AI",
+  "description": "Découvrez les commerces et services locaux avec l'assistante SENIA.",
+  "lang": "fr-SN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f7f2",
+  "theme_color": "#10251f",
+  "icons": [
+    { "src": "/assets/sen-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
