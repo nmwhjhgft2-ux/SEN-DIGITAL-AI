@@ -78,4 +78,4 @@ document.addEventListener('keydown', (event) => {
   }
 });
 document.querySelector('#year').textContent = new Date().getFullYear();
-if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch((error) => console.error('Échec de l’enregistrement du mode hors ligne :', error)));
+if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch((error) => console.error('Échec de l’enregistrement du mode hors ligne :', error)));
